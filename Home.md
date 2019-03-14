@@ -1,1 +1,4 @@
-Welcome to the python wiki!
+```python
+print("Welcome to the python wiki!")
+```
+
